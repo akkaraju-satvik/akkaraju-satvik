@@ -1,10 +1,15 @@
-<a href="https://satvik.xyz">
-  <img src="assets/card.png" alt="Satvik Akkaraju — Software Engineer. Back-end Development · Distributed Systems · Cloud Infrastructure" width="100%">
-</a>
+# Satvik Akkaraju
 
-<p align="center">
-  <a href="https://satvik.xyz/projects"><img src="assets/btn-projects.svg" alt="Projects" height="40"></a>
-  <a href="https://satvik.xyz/resume"><img src="assets/btn-resume.svg" alt="Résumé" height="40"></a>
-  <a href="https://satvik.xyz/about"><img src="assets/btn-about.svg" alt="About" height="40"></a>
-  <a href="https://satvik.xyz/contact"><img src="assets/btn-contact.svg" alt="Contact" height="40"></a>
-</p>
+Back-end engineer working on payments, data pipelines and distributed systems. Software Engineer at StackWealth (FinTech).
+
+## Selected work
+
+- **[dbmap](https://github.com/akkaraju-satvik/dbmap)**: schema migration CLI for PostgreSQL (Go)
+- **[diarized-transcription](https://github.com/akkaraju-satvik/diarized-transcription)**: speaker-labeled transcripts with NVIDIA Nemotron-3 diarization and Whisper (Python)
+- **[Kafui](https://kafui.satvik.xyz)**: desktop client for Apache Kafka (Java, Spring Boot, Angular, Tauri)
+
+## Stack
+
+Go · Python · TypeScript · Java · PostgreSQL · Kafka · Redis · AWS · GCP · Docker · Kubernetes · Terraform
+
+[satvik.xyz](https://satvik.xyz) · [Résumé](https://satvik.xyz/resume) · [LinkedIn](https://www.linkedin.com/in/akkaraju-satvik/)
